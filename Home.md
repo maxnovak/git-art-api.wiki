@@ -1,4 +1,9 @@
 Welcome to the git-art wiki!
 
-Example curl request:
-curl -X POST -d "{\"name\":\"foobar\", \"email\":\"foo\", \"pattern\":\"word\", \"word\":\"foobar\", \"year\":2000, \"repoName\":\"foobar\"}" --output output.zip localhost:8080/make-art
+Example curl requests:
+
+#### `pattern:word`
+curl -X POST -d "{\"name\":\"foobar\", \"email\":\"foo@foo.com\", \"pattern\":\"word\", \"word\":\"foobar\", \"year\":2000, \"repoName\":\"foobar\"}" --output output.zip http://localhost:8080/make-art
+
+#### `pattern:matrix`
+curl -v -X POST -d '{"name":"foobar", "email":"foo@foo.com", "pattern":"matrix", "year":"2000", "repoName":"foobar", "matrix":{ "matrix":[ [0,0,0,1,0,0,0], [0,0,0,1,1,1,1], [0,0,0,1,0,0,0] ]}}' --output output.zip http://localhost:8080/make-art
